@@ -1,8 +1,10 @@
 # -*- mode: sh; eval: (sh-set-shell "zsh") -*-
 #
-# @name antigravity
-# @description Zsh plugin to set up environment when running in Google's Antigravity IDE.
-# @repository https://github.com/johnstonskj/zsh-antigravity-plugin
+# @name: antigravity
+# @description: Set up environment when running inside Google's Antigravity IDE.
+# @repository: https://github.com/johnstonskj/zsh-antigravity-plugin
+# @version: 0.1.1
+# @license: MIT AND Apache-2.0
 #
 
 
