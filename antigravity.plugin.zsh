@@ -16,7 +16,5 @@
 antigravity_plugin_init() {
     builtin emulate -L zsh
 
-    local plugin_name="antigravity"
-
-    @zplugins_add_to_path_if_exists "${plugin_name}" "${HOME}/.${plugin_name}/${plugin_name}/bin"
+    @zplugins_add_to_path_if_exists antigravity "${HOME}/.antigravity/antigravity/bin"
 }
